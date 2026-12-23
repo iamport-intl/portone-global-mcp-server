@@ -54,7 +54,7 @@ JSON
 
 {
        "iss": "PORTONE",
-       "sub": "SglffyyZgojEdXWL",
+       "sub": "<YOUR_CLIENT_KEY>",
        "iat": 1516239022,
        "exp": 1516239122
 }
@@ -100,7 +100,7 @@ cURL
 
 curl --request GET \
      --url https://api.portone.cloud/api/transaction/MERCHANT1647433108462/status \
-     --header 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjI2NDk3NjU5MDEsImlhdCI6MTY0OTc2NTkwMSwiaXNzIjoiQ0hBSVBBWSIsInN1YiI6Ik5QU2taWlllZkd5S3ZCeGkifQ.VHicuV4dvfp8skktlcRVJNS_WwsD_MtKB4JLBbLWOcQ' \
+     --header 'Authorization: Bearer <YOUR_JWT_TOKEN>' \
      --header 'X-Portone-Client-Key: ShgshjhgHdg' \
      --header 'accept: application/json'
 

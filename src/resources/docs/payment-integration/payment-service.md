@@ -71,11 +71,11 @@ JavaScript
 <script>
 const portone = new window.PortOne({
     // Your PortOne Key
-    portOneKey: 'pptafmcddmszvgXl'
+    portOneKey: '<YOUR_CLIENT_KEY>'
 })
 portone.paymentService.payment({
     // new uniform payment request format example for Momopay
-    "key": "pptafmcddmszvgXl",
+    "key": "<YOUR_CLIENT_KEY>",
     "pmt_channel": "STRIPE",
     "pmt_method": "STRIPE_CARD",
     "merchant_order_id":"MERCHANT1617366877238",
@@ -101,11 +101,11 @@ JavaScript
 <script>
 const portone = new window.PortOne({
     // Your PortOne Key
-    portOneKey: 'pptafmcddmszvgXl'
+    portOneKey: '<YOUR_CLIENT_KEY>'
 })
 portone.paymentService.payment({
     // new uniform payment request format example for Momopay
-    "key": "pptafmcddmszvgXl",
+    "key": "<YOUR_CLIENT_KEY>",
     "pmt_channel": "STRIPE",
     "pmt_method": "STRIPE_CARD",
     "merchant_order_id":"MERCHANT1617366877238",

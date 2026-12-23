@@ -113,8 +113,8 @@ JavaScript
 <script>
 const portone = new window.PortOne({
     // Your PortOne Key
-    portOneKey: 'pptafmcddmszvgXl',
-    jwtToken: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJOUFNrWlpZZWZHeUt2QnhpIiwiaXNzIjoiQ0hBSVBBWSIsImlhdCI6MTYzMzMzOTAzMiwiZXhwIjoxNjczMzM5MDMy',
+    portOneKey: '<YOUR_CLIENT_KEY>',
+    jwtToken: '<YOUR_JWT_TOKEN>',
 })
 portone.checkoutService.checkout({
     "merchant_details": {
@@ -154,8 +154,8 @@ JavaScript
 <script>
 const portone = new window.PortOne({
     // Your PortOne Key
-    portOneKey: 'pptafmcddmszvgXl',
-    jwtToken: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJOUFNrWlpZZWZHeUt2QnhpIiwiaXNzIjoiQ0hBSVBBWSIsImlhdCI6MTYzMzMzOTAzMiwiZXhwIjoxNjczMzM5MDMy',
+    portOneKey: '<YOUR_CLIENT_KEY>',
+    jwtToken: '<YOUR_JWT_TOKEN>',
 })
 portone.checkoutService.checkout({
     "merchant_details": {

@@ -344,7 +344,7 @@ JavaScript
 
 ```rdmd-code lang-javascript theme-light
 
-let jwtToken = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSEFJUEFZIiwic3ViIjoibHpyWUZQZnlNTFJPYWxsWiIsImlhdCI6MTYzMjM5MDkyMCwiZXhwIjoyNzMyMzkwOTIwfQ.IRgiM-zjAdJEVDuPSNfxmDszZQi_csE1q7xjVRvPvoc';
+let jwtToken = '<YOUR_JWT_TOKEN>';
 
 ```
 
@@ -355,7 +355,7 @@ JavaScript
 ```rdmd-code lang-javascript theme-light
 
 let payload = {
-      portOneKey: 'SglffyyZgojEdXWL',
+      portOneKey: '<YOUR_CLIENT_KEY>',
       merchantDetails: {
         name: 'PortOne',
         logo: 'https://upload.wikimedia.org/wikipedia/commons/a/a6/Logo_NIKE.svg',

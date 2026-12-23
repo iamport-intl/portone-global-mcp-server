@@ -68,7 +68,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjI2NDk3NjU5MDEsImlhdCI6MTY0OTc2NTkwMSwiaXNzIjoiQ0hBSVBBWSIsInN1YiI6Ik5QU2taWlllZkd5S3ZCeGkifQ.VHicuV4dvfp8skktlcRVJNS_WwsD_MtKB4JLBbLWOcQ
+            <YOUR_JWT_TOKEN>
         - name: mkey
           in: path
           schema:
@@ -156,7 +156,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjI2NDk3NjU5MDEsImlhdCI6MTY0OTc2NTkwMSwiaXNzIjoiQ0hBSVBBWSIsInN1YiI6Ik5QU2taWlllZkd5S3ZCeGkifQ.VHicuV4dvfp8skktlcRVJNS_WwsD_MtKB4JLBbLWOcQ
+            <YOUR_JWT_TOKEN>
         - name: X-Portone-Client-Key
           in: header
           schema:
@@ -268,7 +268,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjI2NDk3NjU5MDEsImlhdCI6MTY0OTc2NTkwMSwiaXNzIjoiQ0hBSVBBWSIsInN1YiI6Ik5QU2taWlllZkd5S3ZCeGkifQ.VHicuV4dvfp8skktlcRVJNS_WwsD_MtKB4JLBbLWOcQ
+            <YOUR_JWT_TOKEN>
         - name: mkey
           in: path
           schema:
@@ -423,7 +423,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjI2NDk3NjU5MDEsImlhdCI6MTY0OTc2NTkwMSwiaXNzIjoiQ0hBSVBBWSIsInN1YiI6Ik5QU2taWlllZkd5S3ZCeGkifQ.VHicuV4dvfp8skktlcRVJNS_WwsD_MtKB4JLBbLWOcQ
+            <YOUR_JWT_TOKEN>
         - name: mkey
           in: path
           schema:
@@ -455,12 +455,12 @@ paths:
                           "name": "Test Company",
                           "email_address": "testcoolmate2@gmail.com",
                           "merchant_status": "ACTIVE",
-                          "key": "lzrYFPfyMLROallZ",
+                          "key": "<YOUR_CLIENT_KEY>",
                           "master_merchant_access": true,
                           "use_master_merchant_creds": false,
                           "is_login_allowed": true,
                           "is_invite_merchant": true,
-                          "kyc_link": "https://kyc.portone.cloud/lzrYFPfyMLROallZ",
+                          "kyc_link": "https://kyc.portone.cloud/<YOUR_CLIENT_KEY>",
                           "kyc_status": "SUBMITTED",
                           "send_kyc_link_email": false
                       },
@@ -537,7 +537,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjI2NDk3NjU5MDEsImlhdCI6MTY0OTc2NTkwMSwiaXNzIjoiQ0hBSVBBWSIsInN1YiI6Ik5QU2taWlllZkd5S3ZCeGkifQ.VHicuV4dvfp8skktlcRVJNS_WwsD_MtKB4JLBbLWOcQ
+            <YOUR_JWT_TOKEN>
         - name: mkey
           in: path
           schema:
@@ -702,7 +702,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjI2NDk3NjU5MDEsImlhdCI6MTY0OTc2NTkwMSwiaXNzIjoiQ0hBSVBBWSIsInN1YiI6Ik5QU2taWlllZkd5S3ZCeGkifQ.VHicuV4dvfp8skktlcRVJNS_WwsD_MtKB4JLBbLWOcQ
+            <YOUR_JWT_TOKEN>
         - name: mkey
           in: path
           schema:
@@ -833,7 +833,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjI2NDk3NjU5MDEsImlhdCI6MTY0OTc2NTkwMSwiaXNzIjoiQ0hBSVBBWSIsInN1YiI6Ik5QU2taWlllZkd5S3ZCeGkifQ.VHicuV4dvfp8skktlcRVJNS_WwsD_MtKB4JLBbLWOcQ
+            <YOUR_JWT_TOKEN>
         - name: mkey
           in: path
           schema:
@@ -903,7 +903,7 @@ paths:
                       "source": "api",
                       "payment_method_used": "",
                       "merchant_name": "Test Company",
-                      "merchant_key": "lzrYFPfyMLROallZ",
+                      "merchant_key": "<YOUR_CLIENT_KEY>",
                       "merchant_email_address": "testcoolmate2@gmail.com",
                       "recon_status": "",
                       "channel_name": "NINEPAY",
@@ -1025,7 +1025,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjI2NDk3NjU5MDEsImlhdCI6MTY0OTc2NTkwMSwiaXNzIjoiQ0hBSVBBWSIsInN1YiI6Ik5QU2taWlllZkd5S3ZCeGkifQ.VHicuV4dvfp8skktlcRVJNS_WwsD_MtKB4JLBbLWOcQ
+            <YOUR_JWT_TOKEN>
         - name: mkey
           in: path
           schema:
@@ -1161,7 +1161,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjI2NDk3NjU5MDEsImlhdCI6MTY0OTc2NTkwMSwiaXNzIjoiQ0hBSVBBWSIsInN1YiI6Ik5QU2taWlllZkd5S3ZCeGkifQ.VHicuV4dvfp8skktlcRVJNS_WwsD_MtKB4JLBbLWOcQ
+            <YOUR_JWT_TOKEN>
         - name: mkey
           in: path
           schema:
@@ -1203,7 +1203,7 @@ paths:
                       "link_ref": "2AhPD4pbnHzDIhASC3EBvxJ7Gw5",
                       "amount": 2000,
                       "countryCode": "VN",
-                      "portone_key": "awndlbsjlkRijejj",
+                      "portone_key": "<YOUR_CLIENT_KEY>",
                       "status": "Success",
                       "success_url": "https://checkout.portone.cloud/success.html",
                       "cancel_url": "https://checkout.portone.cloud/failure.html",
@@ -1229,7 +1229,7 @@ paths:
                       "notify_by_email": false,
                       "notify_by_phone": false,
                       "show_items": true,
-                      "merchant_key": "awndlbsjlkRijejj",
+                      "merchant_key": "<YOUR_CLIENT_KEY>",
                       "merchant_email_address": "nikhil+sb2@portone.io",
                       "customer_name": "",
                       "customer_email_address": "",

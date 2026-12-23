@@ -56,7 +56,7 @@ Dashboard
 | Key | Value |
 | --- | --- |
 | Api Key | ak\_test\_4LK7EONA1P823M50QZQT |
-| Api Secret | sk\_test\_tGjwPxpYf5jPdPw51eSA8fJYIm0KKkUrPtxcraNYyDicDvDqGW9y6d2stJVkxd4xOndmvKwvcX7lwGTOeGs0Jv5aH7MXFuHVWt8OEk2d6Wh9IfRomcZ2BrOq3Xq7z9bm |
+| Api Secret | \<YOUR_TAZAPAY_SANDBOX_API_SECRET\> |
 
 * * *
 
@@ -65,7 +65,7 @@ Dashboard
 | Key | Value |
 | --- | --- |
 | Api Key | ak\_test\_A4GJLD6ISISWG6JHS9G3 |
-| Api Secret | sk\_test\_1E2Ys0TAlfSOIEzhGJVZd0RyMt7ejAd50J85AOUNmBO7YikGIHE6yRXEpq3nS1Pdg91MhJ1quknZskCJCXmkixGUddSrVtOhNHDfpnRpttitUOQrSrxEwwFS0E2ocuHW |
+| Api Secret | \<YOUR_TAZAPAY_SANDBOX_API_SECRET\> |
 
 To simulate a successful and failed transaction, use the following UPI IDs:
 

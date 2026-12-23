@@ -65,7 +65,7 @@ With cryptocurrency payments, customers simply send funds (eg. Bitcoin) from the
 | Key | Value |
 | --- | --- |
 | ClientId | oacid-cm74le3d1358svuis7179die0 |
-| Client Secret | f495c6ca7000ef19b1709c3e2010c03ab8a83ce4691eefe22bdf289828a3fa6a |
+| Client Secret | \<YOUR_TRIPLE_A_SANDBOX_CLIENT_SECRET\> |
 | Merchant Key | mkey-clm05hliw1apaqdishdmr2b6r |
 
 * * *

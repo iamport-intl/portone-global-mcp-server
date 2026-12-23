@@ -29,8 +29,8 @@ paths:
                 - portone_key
                 - portone_secret
               example:
-                portone_key: 'sjcrvcbVYkFobHlx'
-                portone_secret: '6cd264c70ec38d41a5dc2662e98c72bac58d3afc5bb4e80debbe3a976a0dc4eb'
+                portone_key: '<YOUR_CLIENT_KEY>'
+                portone_secret: '<YOUR_SECRET_KEY>'
       parameters:
         - name: Content-Type
           in: header
@@ -60,7 +60,7 @@ paths:
                 {
                     "content": {
                         "expires_in": 21600,
-                        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MjQzMjM2NTEsImlhdCI6MTcyNDMwMjA1MSwiaXNzIjoiUE9SVE9ORSIsInN1YiI6InNqY3J2Y2JWWWtGb2JIbHgifQ.-A7y_JSRNbST9wIE26xd-oq0vLsQ-PavhHyxSts0glY"
+                        "token": "<YOUR_JWT_TOKEN>"
                     },
                     "message": "Auth Token generated successfully!",
                     "status_code": "2000",
@@ -87,7 +87,7 @@ paths:
                   summary: Incorrect key
                   value: |-
                     {
-                        "message": "Merchant not found for this key : sjcrvcbVYkFobHlx1",
+                        "message": "Merchant not found for this key : <YOUR_CLIENT_KEY>",
                         "status_code": "4016",
                         "status_reason": "MERCHANT_NOT_FOUND"
                     }
@@ -140,7 +140,7 @@ paths:
                 - failure_url
               type: object
               example:
-                portone_key: 'sjcrvcbVYkFobHlx'
+                portone_key: '<YOUR_CLIENT_KEY>'
                 currency: 'THB'
                 amount: 111.12
                 merchant_order_id: 'e203767a-ae29-42dc-820f-61cbde24966e'
@@ -154,12 +154,12 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MjQzMjM2NTEsImlhdCI6MTcyNDMwMjA1MSwiaXNzIjoiUE9SVE9ORSIsInN1YiI6InNqY3J2Y2JWWWtGb2JIbHgifQ.-A7y_JSRNbST9wIE26xd-oq0vLsQ-PavhHyxSts0glY
+            <YOUR_JWT_TOKEN>
         - name: X-Portone-Client-Key
           in: header
           schema:
             type: string
-          example: sjcrvcbVYkFobHlx
+          example: <YOUR_CLIENT_KEY>
         - name: Content-Type
           in: header
           schema:
@@ -214,7 +214,7 @@ paths:
                   summary: Invalid url
                   value: |-
                     {
-                        "message": "Merchant not found for this key : sjcrvcbVYkFobHlx1",
+                        "message": "Merchant not found for this key : <YOUR_CLIENT_KEY>",
                         "status_code": "4016",
                         "status_reason": "MERCHANT_NOT_FOUND"
                     }
@@ -345,7 +345,7 @@ paths:
                 - failure_url
               type: object
               example:
-                key: 'pbmYjsswixLjpqmj'
+                key: '<YOUR_CLIENT_KEY>'
                 merchant_order_id: '<Unique Merchant Order ID>'
                 amount: 100000
                 currency: 'VND'
@@ -423,7 +423,7 @@ paths:
           in: header
           schema:
             type: string
-          example: 'pbmYjsswixLjpqmj'
+          example: '<YOUR_CLIENT_KEY>'
       responses:
         '200':
           description: Successful response
@@ -614,7 +614,7 @@ paths:
                 - environment
               type: object
               example:
-                portone_key: 'pbmYjsswixLjpqmj'
+                portone_key: '<YOUR_CLIENT_KEY>'
                 merchant_details:
                   name: Nike
                   back_url: https://demo.portone.cloud/checkout.html
@@ -685,12 +685,12 @@ paths:
           in: header
           schema:
             type: string
-          example: 'pbmYjsswixLjpqmj'
+          example: '<YOUR_CLIENT_KEY>'
         - name: X-Portone-SubMerchant-Key
           in: header
           schema:
             type: string
-          example: 'gvFFggsdgGfrshuh'
+          example: '<YOUR_CLIENT_KEY>'
         - name: Authorization
           in: header
           description: The `Authorization` header is used to include the JWT for authenticating API requests; learn how to generate the token <a href="/docs/jwt-authentication" target="_blank">in this guide</a>
@@ -698,7 +698,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjI2NDk3NjU5MDEsImlhdCI6MTY0OTc2NTkwMSwiaXNzIjoiQ0hBSVBBWSIsInN1YiI6Ik5QU2taWlllZkd5S3ZCeGkifQ.VHicuV4dvfp8skktlcRVJNS_WwsD_MtKB4JLBbLWOcQ
+            <YOUR_JWT_TOKEN>
       responses:
         '200':
           description: Successful response
@@ -868,7 +868,7 @@ paths:
           in: header
           schema:
             type: string
-          example: 'gvFFggsdgGfrshuh'
+          example: '<YOUR_CLIENT_KEY>'
         - name: payment_link_ref
           in: path
           schema:
@@ -881,7 +881,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjI2NDk3NjU5MDEsImlhdCI6MTY0OTc2NTkwMSwiaXNzIjoiQ0hBSVBBWSIsInN1YiI6Ik5QU2taWlllZkd5S3ZCeGkifQ.VHicuV4dvfp8skktlcRVJNS_WwsD_MtKB4JLBbLWOcQ
+            <YOUR_JWT_TOKEN>
       responses:
         '200':
           description: Successful response
@@ -1160,7 +1160,7 @@ paths:
           in: header
           schema:
             type: string
-          example: NPSkZZYefGyKvBxi
+          example: <YOUR_CLIENT_KEY>
         - name: Authorization
           in: header
           description: The `Authorization` header is used to include the JWT for authenticating API requests; learn how to generate the token <a href="/docs/jwt-authentication" target="_blank">in this guide</a>
@@ -1168,7 +1168,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjI2NDk3NjU5MDEsImlhdCI6MTY0OTc2NTkwMSwiaXNzIjoiQ0hBSVBBWSIsInN1YiI6Ik5QU2taWlllZkd5S3ZCeGkifQ.VHicuV4dvfp8skktlcRVJNS_WwsD_MtKB4JLBbLWOcQ
+            <YOUR_JWT_TOKEN>
         - name: payment_link_ref
           in: path
           schema:
@@ -1275,7 +1275,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjI2NDk3NjU5MDEsImlhdCI6MTY0OTc2NTkwMSwiaXNzIjoiQ0hBSVBBWSIsInN1YiI6Ik5QU2taWlllZkd5S3ZCeGkifQ.VHicuV4dvfp8skktlcRVJNS_WwsD_MtKB4JLBbLWOcQ
+            <YOUR_JWT_TOKEN>
         - name: key
           in: path
           schema:
@@ -1353,7 +1353,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjI2NDk3NjU5MDEsImlhdCI6MTY0OTc2NTkwMSwiaXNzIjoiQ0hBSVBBWSIsInN1YiI6Ik5QU2taWlllZkd5S3ZCeGkifQ.VHicuV4dvfp8skktlcRVJNS_WwsD_MtKB4JLBbLWOcQ
+            <YOUR_JWT_TOKEN>
         - name: environment
           in: query
           schema:
@@ -1443,7 +1443,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjI2NDk3NjU5MDEsImlhdCI6MTY0OTc2NTkwMSwiaXNzIjoiQ0hBSVBBWSIsInN1YiI6Ik5QU2taWlllZkd5S3ZCeGkifQ.VHicuV4dvfp8skktlcRVJNS_WwsD_MtKB4JLBbLWOcQ
+            <YOUR_JWT_TOKEN>
         - name: merchantOrderRef
           in: path
           schema:
@@ -1507,7 +1507,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjI2NDk3NjU5MDEsImlhdCI6MTY0OTc2NTkwMSwiaXNzIjoiQ0hBSVBBWSIsInN1YiI6Ik5QU2taWlllZkd5S3ZCeGkifQ.VHicuV4dvfp8skktlcRVJNS_WwsD_MtKB4JLBbLWOcQ
+            <YOUR_JWT_TOKEN>
         - name: key
           in: path
           schema:
@@ -1568,7 +1568,7 @@ paths:
                       "source": "checkout",
                       "payment_method_used": "",
                       "merchant_name": "PortOne",
-                      "merchant_key": "dzcylAVbbBkhkSeg",
+                      "merchant_key": "<YOUR_CLIENT_KEY>",
                       "merchant_email_address": "cenoyeh653@canyona.com",
                       "channel_name": "APPOTAPAY",
                       "payment_link_merchant_order_ref": "21DF3546B042821",
@@ -1642,7 +1642,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjI2NDk3NjU5MDEsImlhdCI6MTY0OTc2NTkwMSwiaXNzIjoiQ0hBSVBBWSIsInN1YiI6Ik5QU2taWlllZkd5S3ZCeGkifQ.VHicuV4dvfp8skktlcRVJNS_WwsD_MtKB4JLBbLWOcQ
+            <YOUR_JWT_TOKEN>
         - name: merchantLinkRef
           in: path
           schema:
@@ -1728,7 +1728,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjI2NDk3NjU5MDEsImlhdCI6MTY0OTc2NTkwMSwiaXNzIjoiQ0hBSVBBWSIsInN1YiI6Ik5QU2taWlllZkd5S3ZCeGkifQ.VHicuV4dvfp8skktlcRVJNS_WwsD_MtKB4JLBbLWOcQ
+            <YOUR_JWT_TOKEN>
         - name: portOneLinkRef
           in: path
           schema:
@@ -1814,7 +1814,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjI2NDk3NjU5MDEsImlhdCI6MTY0OTc2NTkwMSwiaXNzIjoiQ0hBSVBBWSIsInN1YiI6Ik5QU2taWlllZkd5S3ZCeGkifQ.VHicuV4dvfp8skktlcRVJNS_WwsD_MtKB4JLBbLWOcQ
+            <YOUR_JWT_TOKEN>
         - name: smchKey
           in: path
           schema:
@@ -1933,7 +1933,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjI2NDk3NjU5MDEsImlhdCI6MTY0OTc2NTkwMSwiaXNzIjoiQ0hBSVBBWSIsInN1YiI6Ik5QU2taWlllZkd5S3ZCeGkifQ.VHicuV4dvfp8skktlcRVJNS_WwsD_MtKB4JLBbLWOcQ
+            <YOUR_JWT_TOKEN>
         - name: key
           in: path
           schema:
@@ -2044,7 +2044,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjI2NDk3NjU5MDEsImlhdCI6MTY0OTc2NTkwMSwiaXNzIjoiQ0hBSVBBWSIsInN1YiI6Ik5QU2taWlllZkd5S3ZCeGkifQ.VHicuV4dvfp8skktlcRVJNS_WwsD_MtKB4JLBbLWOcQ
+            <YOUR_JWT_TOKEN>
         - name: key
           in: path
           schema:
@@ -2129,7 +2129,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjI2NDk3NjU5MDEsImlhdCI6MTY0OTc2NTkwMSwiaXNzIjoiQ0hBSVBBWSIsInN1YiI6Ik5QU2taWlllZkd5S3ZCeGkifQ.VHicuV4dvfp8skktlcRVJNS_WwsD_MtKB4JLBbLWOcQ
+            <YOUR_JWT_TOKEN>
         - name: environment
           in: query
           schema:
@@ -2250,7 +2250,7 @@ paths:
           in: header
           schema:
             type: string
-          example: NPSkZZYefGyKvBxi
+          example: <YOUR_CLIENT_KEY>
         - name: Authorization
           in: header
           description: The `Authorization` header is used to include the JWT for authenticating API requests; learn how to generate the token <a href="/docs/jwt-authentication" target="_blank">in this guide</a>
@@ -2258,7 +2258,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjI2NDk3NjU5MDEsImlhdCI6MTY0OTc2NTkwMSwiaXNzIjoiQ0hBSVBBWSIsInN1YiI6Ik5QU2taWlllZkd5S3ZCeGkifQ.VHicuV4dvfp8skktlcRVJNS_WwsD_MtKB4JLBbLWOcQ
+            <YOUR_JWT_TOKEN>
         - name: Content-Type
           in: header
           schema:
@@ -2289,7 +2289,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjI2NDk3NjU5MDEsImlhdCI6MTY0OTc2NTkwMSwiaXNzIjoiQ0hBSVBBWSIsInN1YiI6Ik5QU2taWlllZkd5S3ZCeGkifQ.VHicuV4dvfp8skktlcRVJNS_WwsD_MtKB4JLBbLWOcQ
+            <YOUR_JWT_TOKEN>
         - name: order_ref
           in: path
           description: The order_ref of the transaction to capture
@@ -2481,7 +2481,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjI2NDk3NjU5MDEsImlhdCI6MTY0OTc2NTkwMSwiaXNzIjoiQ0hBSVBBWSIsInN1YiI6Ik5QU2taWlllZkd5S3ZCeGkifQ.VHicuV4dvfp8skktlcRVJNS_WwsD_MtKB4JLBbLWOcQ
+            <YOUR_JWT_TOKEN>
         - name: key
           in: path
           description: The PortOne Key of the merchant.
@@ -2530,7 +2530,7 @@ paths:
                         "is_multi_refund_allowed": true,
                         "source": "checkout",
                         "payment_method_used": "International Master Card",
-                        "merchant_key": "SglffyyZgojEdXWL",
+                        "merchant_key": "<YOUR_CLIENT_KEY>",
                         "merchant_email_address": "testmerchant@gmail.com",
                         "channel_name": "GBPRIMEPAY",
                         "remit_status": "UNSETTLED",
@@ -2566,7 +2566,7 @@ paths:
                     type: string
               example: |-
                 {
-                  "message": "This API does not support the Master merchant queries with Portone Key: SglffyyZgojEdXWL",
+                  "message": "This API does not support the Master merchant queries with Portone Key: <YOUR_CLIENT_KEY>",
                   "status_code": "4001",
                   "status_reason": "INVALID_REQUEST"
                 }
@@ -2587,7 +2587,7 @@ paths:
                     type: string
               example: |-
                 {
-                  "message": "Merchants not found with this PortOne Key : SglffyyZgojEdXWL",
+                  "message": "Merchants not found with this PortOne Key : <YOUR_CLIENT_KEY>",
                   "status_code": "4016",
                   "status_message": "MERCHANT_NOT_FOUND"
                 }
