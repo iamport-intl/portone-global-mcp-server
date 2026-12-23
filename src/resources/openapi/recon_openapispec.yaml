@@ -78,7 +78,7 @@ paths:
           description: The `Authorization` header is used to include the JWT for authenticating API requests; learn how to generate the token <a href="/docs/jwt-authentication" target="_blank">in this guide</a>
           schema:
             type: string
-          example: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSEFJUEFZIiwic3ViIjoiY2hhaXBheV9jbGllbnRfaWQiLCJpYXQiOjE1MTYyMzkwMjIsImV4cCI6MTgzMDQwMDMxNn0.CJHQTY-6v5ILILamo13BhVdgK68AIH1oPwXYH4Iyffs
+          example: Bearer <YOUR_JWT_TOKEN>
         - name: Content-Type
           in: header
           schema:
@@ -546,7 +546,7 @@ paths:
           description: The `Authorization` header is used to include the JWT for authenticating API requests; learn how to generate the token <a href="/docs/jwt-authentication" target="_blank">in this guide</a>
           schema:
             type: string
-          example: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSEFJUEFZIiwic3ViIjoiY2hhaXBheV9jbGllbnRfaWQiLCJpYXQiOjE1MTYyMzkwMjIsImV4cCI6MTgzMDQwMDMxNn0.CJHQTY-6v5ILILamo13BhVdgK68AIH1oPwXYH4Iyffs
+          example: Bearer <YOUR_JWT_TOKEN>
         - name: Content-Type
           in: header
           schema:
@@ -1050,7 +1050,7 @@ paths:
           in: header
           schema:
             type: string
-          example: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSEFJUEFZIiwic3ViIjoiY2hhaXBheV9jbGllbnRfaWQiLCJpYXQiOjE1MTYyMzkwMjIsImV4cCI6MTgzMDQwMDMxNn0.CJHQTY-6v5ILILamo13BhVdgK68AIH1oPwXYH4Iyffs
+          example: Bearer <YOUR_JWT_TOKEN>
       responses:
         '200':
           description: OK
@@ -1115,7 +1115,7 @@ paths:
           in: header
           schema:
             type: string
-          example: KkKesAaEAgsQNheX
+          example: <YOUR_CLIENT_KEY>
         - name: Content-Type
           in: header
           schema:
@@ -1126,7 +1126,7 @@ paths:
           description: The `Authorization` header is used to include the JWT for authenticating API requests; learn how to generate the token <a href="/docs/jwt-authentication" target="_blank">in this guide</a>
           schema:
             type: string
-          example: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSEFJUEFZIiwic3ViIjoiY2hhaXBheV9jbGllbnRfaWQiLCJpYXQiOjE1MTYyMzkwMjIsImV4cCI6MTgzMDQwMDMxNn0.CJHQTY-6v5ILILamo13BhVdgK68AIH1oPwXYH4Iyffs
+          example: Bearer <YOUR_JWT_TOKEN>
       responses:
         '200':
           description: OK
@@ -1294,7 +1294,7 @@ paths:
           in: header
           schema:
             type: string
-          example: KkKesAaEAgsQNheX
+          example: <YOUR_CLIENT_KEY>
         - name: Content-Type
           in: header
           schema:
@@ -1305,7 +1305,7 @@ paths:
           description: The `Authorization` header is used to include the JWT for authenticating API requests; learn how to generate the token <a href="/docs/jwt-authentication" target="_blank">in this guide</a>
           schema:
             type: string
-          example: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSEFJUEFZIiwic3ViIjoiY2hhaXBheV9jbGllbnRfaWQiLCJpYXQiOjE1MTYyMzkwMjIsImV4cCI6MTgzMDQwMDMxNn0.CJHQTY-6v5ILILamo13BhVdgK68AIH1oPwXYH4Iyffs
+          example: Bearer <YOUR_JWT_TOKEN>
       responses:
         '200':
           description: OK
@@ -1407,7 +1407,7 @@ paths:
           description: The `Authorization` header is used to include the JWT for authenticating API requests; learn how to generate the token <a href="/docs/jwt-authentication" target="_blank">in this guide</a>
           schema:
             type: string
-          example: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSEFJUEFZIiwic3ViIjoiY2hhaXBheV9jbGllbnRfaWQiLCJpYXQiOjE1MTYyMzkwMjIsImV4cCI6MTgzMDQwMDMxNn0.CJHQTY-6v5ILILamo13BhVdgK68AIH1oPwXYH4Iyffs
+          example: Bearer <YOUR_JWT_TOKEN>
         - name: environment
           in: query
           schema:

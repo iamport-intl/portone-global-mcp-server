@@ -45,7 +45,7 @@ JSON
   "source": "checkout",
   "payment_method_used": "테스트카드 | ************4242",
   "merchant_name": "ShopCity",
-  "merchant_key": "qcFJvupbcbdcyNFg",
+  "merchant_key": "<YOUR_CLIENT_KEY>",
   "merchant_email_address": "nitesh@portone.io",
   "channel_name": "PAYLETTER",
   "environment": "sandbox",

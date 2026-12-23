@@ -61,18 +61,18 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSEFJUEFZIiwic3ViIjoiY2hhaXBheV9jbGllbnRfaWQiLCJpYXQiOjE1MTYyMzkwMjIsImV4cCI6MTgzMDQwMDMxNn0.CJHQTY-6v5ILILamo13BhVdgK68AIH1oPwXYH4Iyffs
+            <YOUR_JWT_TOKEN>
         - name: X-Portone-Client-Key
           in: header
           schema:
             type: string
-          example: SglffyyZgojEdXWL
+          example: <YOUR_CLIENT_KEY>
         - name: key
           in: path
           schema:
             type: string
           required: true
-          example: NPSkZZYefGyKvBxi
+          example: <YOUR_CLIENT_KEY>
       responses:
         '200':
           description: Successful response
@@ -181,12 +181,12 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSEFJUEFZIiwic3ViIjoiY2hhaXBheV9jbGllbnRfaWQiLCJpYXQiOjE1MTYyMzkwMjIsImV4cCI6MTgzMDQwMDMxNn0.CJHQTY-6v5ILILamo13BhVdgK68AIH1oPwXYH4Iyffs
+            <YOUR_JWT_TOKEN>
         - name: X-Portone-Client-Key
           in: header
           schema:
             type: string
-          example: SglffyyZgojEdXWL
+          example: <YOUR_CLIENT_KEY>
         - name: va_number
           in: path
           schema:
@@ -360,13 +360,13 @@ paths:
                           type: string
                           description: Country of the account holder
               example:
-                key: "dzcylAVbbBkhkSeg"
+                key: "<YOUR_CLIENT_KEY>"
                 channel_key: "GBPRIMEPAY_PAYOUT"
                 signature_hash: "abc@123"
                 environment: "sandbox"
                 split_payouts: false
                 txn_details:
-                  virtual_acc_no: "dzcylAVbbBkhkSeg-12345678911_sandbox"
+                  virtual_acc_no: "<YOUR_CLIENT_KEY>-12345678911_sandbox"
                   amount: 100
                   currency: "THB"
                   txn_ref: "txnref_78C57474A06E278"
@@ -405,7 +405,7 @@ paths:
           in: header
           schema:
             type: string
-          example: SglffyyZgojEdXWL
+          example: <YOUR_CLIENT_KEY>
         - name: Authorization
           in: header
           description: The `Authorization` header is used to include the JWT for authenticating API requests; learn how to generate the token <a href="/docs/jwt-authentication" target="_blank">in this guide</a>
@@ -413,7 +413,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSEFJUEFZIiwic3ViIjoiY2hhaXBheV9jbGllbnRfaWQiLCJpYXQiOjE1MTYyMzkwMjIsImV4cCI6MTgzMDQwMDMxNn0.CJHQTY-6v5ILILamo13BhVdgK68AIH1oPwXYH4Iyffs
+            <YOUR_JWT_TOKEN>
       responses:
         '200':
           description: Successful response
@@ -486,12 +486,12 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSEFJUEFZIiwic3ViIjoiY2hhaXBheV9jbGllbnRfaWQiLCJpYXQiOjE1MTYyMzkwMjIsImV4cCI6MTgzMDQwMDMxNn0.CJHQTY-6v5ILILamo13BhVdgK68AIH1oPwXYH4Iyffs
+            <YOUR_JWT_TOKEN>
         - name: X-Portone-Client-Key
           in: header
           schema:
             type: string
-          example: SglffyyZgojEdXWL
+          example: <YOUR_CLIENT_KEY>
         - name: environment
           in: query
           schema:
@@ -503,7 +503,7 @@ paths:
           schema:
             type: string
           required: true
-          example: NPSkZZYefGyKvBxi
+          example: <YOUR_CLIENT_KEY>
       responses:
         '200':
           description: Successful response
@@ -634,7 +634,7 @@ paths:
                 - bank_name
                 - environment
               example:
-                portone_key: SglffyyZgojEdXWL
+                portone_key: <YOUR_CLIENT_KEY>
                 channel_key: EPAY_PAYOUT
                 bank_number: '970423'
                 account_number: '13210013240000'
@@ -648,14 +648,14 @@ paths:
           in: header
           schema:
             type: string
-          example: SglffyyZgojEdXWL
+          example: <YOUR_CLIENT_KEY>
         - name: Authorization
           in: header
           description: The `Authorization` header is used to include the JWT for authenticating API requests; learn how to generate the token <a href="/docs/jwt-authentication" target="_blank">in this guide</a>
           schema:
             type: string
           example: >-
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSEFJUEFZIiwic3ViIjoiY2hhaXBheV9jbGllbnRfaWQiLCJpYXQiOjE1MTYyMzkwMjIsImV4cCI6MTgzMDQwMDMxNn0.CJHQTY-6v5ILILamo13BhVdgK68AIH1oPwXYH4Iyffs
+            <YOUR_JWT_TOKEN>
       responses:
         '200':
           description: Successful response
@@ -771,12 +771,12 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSEFJUEFZIiwic3ViIjoiY2hhaXBheV9jbGllbnRfaWQiLCJpYXQiOjE1MTYyMzkwMjIsImV4cCI6MTgzMDQwMDMxNn0.CJHQTY-6v5ILILamo13BhVdgK68AIH1oPwXYH4Iyffs
+            <YOUR_JWT_TOKEN>
         - name: X-Portone-Client-Key
           in: header
           schema:
             type: string
-          example: SglffyyZgojEdXWL
+          example: <YOUR_CLIENT_KEY>
         - name: va_number
           in: path
           schema:
@@ -881,7 +881,7 @@ paths:
           in: header
           schema:
             type: string
-          example: SglffyyZgojEdXWL
+          example: <YOUR_CLIENT_KEY>
         - name: Authorization
           in: header
           description: The `Authorization` header is used to include the JWT for authenticating API requests; learn how to generate the token <a href="/docs/jwt-authentication" target="_blank">in this guide</a>
@@ -889,7 +889,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSEFJUEFZIiwic3ViIjoiY2hhaXBheV9jbGllbnRfaWQiLCJpYXQiOjE1MTYyMzkwMjIsImV4cCI6MTgzMDQwMDMxNn0.CJHQTY-6v5ILILamo13BhVdgK68AIH1oPwXYH4Iyffs
+            <YOUR_JWT_TOKEN>
         - name: portone_txn_reference
           in: path
           schema:
@@ -964,7 +964,7 @@ paths:
           in: header
           schema:
             type: string
-          example: SglffyyZgojEdXWL
+          example: <YOUR_CLIENT_KEY>
         - name: Authorization
           in: header
           description: The `Authorization` header is used to include the JWT for authenticating API requests; learn how to generate the token <a href="/docs/jwt-authentication" target="_blank">in this guide</a>
@@ -972,7 +972,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSEFJUEFZIiwic3ViIjoiY2hhaXBheV9jbGllbnRfaWQiLCJpYXQiOjE1MTYyMzkwMjIsImV4cCI6MTgzMDQwMDMxNn0.CJHQTY-6v5ILILamo13BhVdgK68AIH1oPwXYH4Iyffs
+            <YOUR_JWT_TOKEN>
         - name: portone_txn_reference
           in: path
           schema:
@@ -1078,7 +1078,7 @@ paths:
           in: header
           schema:
             type: string
-          example: SglffyyZgojEdXWL
+          example: <YOUR_CLIENT_KEY>
         - name: Authorization
           in: header
           description: The `Authorization` header is used to include the JWT for authenticating API requests; learn how to generate the token <a href="/docs/jwt-authentication" target="_blank">in this guide</a>
@@ -1086,7 +1086,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSEFJUEFZIiwic3ViIjoiY2hhaXBheV9jbGllbnRfaWQiLCJpYXQiOjE1MTYyMzkwMjIsImV4cCI6MTgzMDQwMDMxNn0.CJHQTY-6v5ILILamo13BhVdgK68AIH1oPwXYH4Iyffs
+            <YOUR_JWT_TOKEN>
       responses:
         '200':
           description: Successful response
@@ -1194,7 +1194,7 @@ paths:
           in: header
           schema:
             type: string
-          example: SglffyyZgojEdXWL
+          example: <YOUR_CLIENT_KEY>
         - name: Authorization
           in: header
           description: The `Authorization` header is used to include the JWT for authenticating API requests; learn how to generate the token <a href="/docs/jwt-authentication" target="_blank">in this guide</a>
@@ -1202,7 +1202,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSEFJUEFZIiwic3ViIjoiY2hhaXBheV9jbGllbnRfaWQiLCJpYXQiOjE1MTYyMzkwMjIsImV4cCI6MTgzMDQwMDMxNn0.CJHQTY-6v5ILILamo13BhVdgK68AIH1oPwXYH4Iyffs
+            <YOUR_JWT_TOKEN>
       responses:
         '200':
           description: Successful response
@@ -1327,7 +1327,7 @@ paths:
           in: header
           schema:
             type: string
-          example: SglffyyZgojEdXWL
+          example: <YOUR_CLIENT_KEY>
         - name: Authorization
           in: header
           description: The `Authorization` header is used to include the JWT for authenticating API requests; learn how to generate the token <a href="/docs/jwt-authentication" target="_blank">in this guide</a>
@@ -1335,7 +1335,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSEFJUEFZIiwic3ViIjoiY2hhaXBheV9jbGllbnRfaWQiLCJpYXQiOjE1MTYyMzkwMjIsImV4cCI6MTgzMDQwMDMxNn0.CJHQTY-6v5ILILamo13BhVdgK68AIH1oPwXYH4Iyffs
+            <YOUR_JWT_TOKEN>
       responses:
         '200':
           description: Successful response
@@ -1501,7 +1501,7 @@ paths:
           in: header
           schema:
             type: string
-          example: SglffyyZgojEdXWL
+          example: <YOUR_CLIENT_KEY>
         - name: Authorization
           in: header
           description: The `Authorization` header is used to include the JWT for authenticating API requests; learn how to generate the token <a href="/docs/jwt-authentication" target="_blank">in this guide</a>
@@ -1509,13 +1509,13 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSEFJUEFZIiwic3ViIjoiY2hhaXBheV9jbGllbnRfaWQiLCJpYXQiOjE1MTYyMzkwMjIsImV4cCI6MTgzMDQwMDMxNn0.CJHQTY-6v5ILILamo13BhVdgK68AIH1oPwXYH4Iyffs
+            <YOUR_JWT_TOKEN>
         - name: key
           in: path
           schema:
             type: string
           required: true
-          example: NPSkZZYefGyKvBxi
+          example: <YOUR_CLIENT_KEY>
       responses:
         '200':
           description: Successful response
@@ -1597,7 +1597,7 @@ paths:
           in: header
           schema:
             type: string
-          example: SglffyyZgojEdXWL
+          example: <YOUR_CLIENT_KEY>
         - name: Authorization
           in: header
           description: The `Authorization` header is used to include the JWT for authenticating API requests; learn how to generate the token <a href="/docs/jwt-authentication" target="_blank">in this guide</a>
@@ -1605,7 +1605,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSEFJUEFZIiwic3ViIjoiY2hhaXBheV9jbGllbnRfaWQiLCJpYXQiOjE1MTYyMzkwMjIsImV4cCI6MTgzMDQwMDMxNn0.CJHQTY-6v5ILILamo13BhVdgK68AIH1oPwXYH4Iyffs
+            <YOUR_JWT_TOKEN>
         - name: environment
           in: query
           schema:
@@ -1627,7 +1627,7 @@ paths:
           schema:
             type: string
           required: true
-          example: NPSkZZYefGyKvBxi
+          example: <YOUR_CLIENT_KEY>
       responses:
         '200':
           description: Successful response
@@ -1754,7 +1754,7 @@ paths:
           in: header
           schema:
             type: string
-          example: SglffyyZgojEdXWL
+          example: <YOUR_CLIENT_KEY>
         - name: Authorization
           in: header
           description: The `Authorization` header is used to include the JWT for authenticating API requests; learn how to generate the token <a href="/docs/jwt-authentication" target="_blank">in this guide</a>
@@ -1762,7 +1762,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSEFJUEFZIiwic3ViIjoiY2hhaXBheV9jbGllbnRfaWQiLCJpYXQiOjE1MTYyMzkwMjIsImV4cCI6MTgzMDQwMDMxNn0.CJHQTY-6v5ILILamo13BhVdgK68AIH1oPwXYH4Iyffs
+            <YOUR_JWT_TOKEN>
         - name: Content-Type
           in: header
           schema:
@@ -1845,12 +1845,12 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSEFJUEFZIiwic3ViIjoiY2hhaXBheV9jbGllbnRfaWQiLCJpYXQiOjE1MTYyMzkwMjIsImV4cCI6MTgzMDQwMDMxNn0.CJHQTY-6v5ILILamo13BhVdgK68AIH1oPwXYH4Iyffs
+            <YOUR_JWT_TOKEN>
         - name: X-Portone-Client-Key
           in: header
           schema:
             type: string
-          example: NPSkZZYefGyKvBxi
+          example: <YOUR_CLIENT_KEY>
         - name: from
           in: query
           schema:
@@ -1975,7 +1975,7 @@ paths:
           in: header
           schema:
             type: string
-          example: SglffyyZgojEdXWL
+          example: <YOUR_CLIENT_KEY>
         - name: Authorization
           in: header
           description: The `Authorization` header is used to include the JWT for authenticating API requests; learn how to generate the token <a href="/docs/jwt-authentication" target="_blank">in this guide</a>
@@ -1983,7 +1983,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSEFJUEFZIiwic3ViIjoiY2hhaXBheV9jbGllbnRfaWQiLCJpYXQiOjE1MTYyMzkwMjIsImV4cCI6MTgzMDQwMDMxNn0.CJHQTY-6v5ILILamo13BhVdgK68AIH1oPwXYH4Iyffs
+            <YOUR_JWT_TOKEN>
       responses:
         '200':
           description: Successful response
@@ -2091,7 +2091,7 @@ paths:
           in: header
           schema:
             type: string
-          example: SglffyyZgojEdXWL
+          example: <YOUR_CLIENT_KEY>
         - name: Authorization
           in: header
           description: The `Authorization` header is used to include the JWT for authenticating API requests; learn how to generate the token <a href="/docs/jwt-authentication" target="_blank">in this guide</a>
@@ -2099,7 +2099,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJDSEFJUEFZIiwic3ViIjoiY2hhaXBheV9jbGllbnRfaWQiLCJpYXQiOjE1MTYyMzkwMjIsImV4cCI6MTgzMDQwMDMxNn0.CJHQTY-6v5ILILamo13BhVdgK68AIH1oPwXYH4Iyffs
+            <YOUR_JWT_TOKEN>
         - name: Content-Type
           in: header
           schema:

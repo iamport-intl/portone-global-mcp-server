@@ -154,7 +154,7 @@ Komoju PG currently only supports JPY(¥) currency.
 | Key | Value |
 | --- | --- |
 | Public Key | pk\_test\_cp6dtxwa6ar9q7tyea5yrhvd |
-| Secret Key | sk\_test\_bb1mpwsgqkfhqqook7nugayn |
+| Secret Key | \<YOUR_KOMOJU_SANDBOX_SECRET_KEY\> |
 
 * * *
 

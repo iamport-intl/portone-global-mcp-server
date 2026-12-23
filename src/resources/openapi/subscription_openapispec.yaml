@@ -98,7 +98,7 @@ paths:
           description: The PortOne Key of the merchant
           schema:
             type: string
-          example: 'gvFFggsdgGfrshuh'
+          example: '<YOUR_CLIENT_KEY>'
         - name: Authorization
           in: header
           description: The `Authorization` header is used to include the JWT for authenticating API requests; learn how to generate the token <a href="/docs/jwt-authentication" target="_blank">in this guide</a>
@@ -106,7 +106,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjI2NDk3NjU5MDEsImlhdCI6MTY0OTc2NTkwMSwiaXNzIjoiQ0hBSVBBWSIsInN1YiI6Ik5QU2taWlllZkd5S3ZCeGkifQ.VHicuV4dvfp8skktlcRVJNS_WwsD_MtKB4JLBbLWOcQ
+            <YOUR_JWT_TOKEN>
       responses:
         '200':
           description: Successful response
@@ -174,7 +174,7 @@ paths:
           description: The PortOne Key of the merchant
           schema:
             type: string
-          example: 'gvFFggsdgGfrshuh'
+          example: '<YOUR_CLIENT_KEY>'
         - name: Authorization
           in: header
           description: The `Authorization` header is used to include the JWT for authenticating API requests; learn how to generate the token <a href="/docs/jwt-authentication" target="_blank">in this guide</a>
@@ -182,7 +182,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjI2NDk3NjU5MDEsImlhdCI6MTY0OTc2NTkwMSwiaXNzIjoiQ0hBSVBBWSIsInN1YiI6Ik5QU2taWlllZkd5S3ZCeGkifQ.VHicuV4dvfp8skktlcRVJNS_WwsD_MtKB4JLBbLWOcQ
+            <YOUR_JWT_TOKEN>
         - name: orderRef
           in: path
           schema:
@@ -256,7 +256,7 @@ paths:
           description: The PortOne Key of the merchant
           schema:
             type: string
-          example: 'gvFFggsdgGfrshuh'
+          example: '<YOUR_CLIENT_KEY>'
         - name: Authorization
           in: header
           description: The `Authorization` header is used to include the JWT for authenticating API requests; learn how to generate the token <a href="/docs/jwt-authentication" target="_blank">in this guide</a>
@@ -264,7 +264,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjI2NDk3NjU5MDEsImlhdCI6MTY0OTc2NTkwMSwiaXNzIjoiQ0hBSVBBWSIsInN1YiI6Ik5QU2taWlllZkd5S3ZCeGkifQ.VHicuV4dvfp8skktlcRVJNS_WwsD_MtKB4JLBbLWOcQ
+            <YOUR_JWT_TOKEN>
         - name: orderRef
           in: path
           schema:
@@ -290,7 +290,7 @@ paths:
                 {
                   "content": {
                     "amount": 1000,
-                    "portone_key": "NPSkZZYefGyKvBxi",
+                    "portone_key": "<YOUR_CLIENT_KEY>",
                     "currency": "THB",
                     "description": "Testing",
                     "environment": "sandbox",
@@ -478,7 +478,7 @@ paths:
           description: The PortOne Key of the merchant
           schema:
             type: string
-          example: 'gvFFggsdgGfrshuh'
+          example: '<YOUR_CLIENT_KEY>'
         - name: Authorization
           in: header
           description: The `Authorization` header is used to include the JWT for authenticating API requests; learn how to generate the token <a href="/docs/jwt-authentication" target="_blank">in this guide</a>
@@ -486,7 +486,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjI2NDk3NjU5MDEsImlhdCI6MTY0OTc2NTkwMSwiaXNzIjoiQ0hBSVBBWSIsInN1YiI6Ik5QU2taWlllZkd5S3ZCeGkifQ.VHicuV4dvfp8skktlcRVJNS_WwsD_MtKB4JLBbLWOcQ
+            <YOUR_JWT_TOKEN>
       responses:
         '200':
           description: Successful response
@@ -615,7 +615,7 @@ paths:
           description: The PortOne Key of the merchant
           schema:
             type: string
-          example: 'gvFFggsdgGfrshuh'
+          example: '<YOUR_CLIENT_KEY>'
         - name: Authorization
           in: header
           description: The `Authorization` header is used to include the JWT for authenticating API requests; learn how to generate the token <a href="/docs/jwt-authentication" target="_blank">in this guide</a>
@@ -623,7 +623,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjI2NDk3NjU5MDEsImlhdCI6MTY0OTc2NTkwMSwiaXNzIjoiQ0hBSVBBWSIsInN1YiI6Ik5QU2taWlllZkd5S3ZCeGkifQ.VHicuV4dvfp8skktlcRVJNS_WwsD_MtKB4JLBbLWOcQ
+            <YOUR_JWT_TOKEN>
       responses:
         '200':
           description: Successful response
@@ -707,7 +707,7 @@ paths:
                 - subscription_order_ref
                 - environment
               example:
-                portone_key: gvFFggsdgGfrshuh
+                portone_key: <YOUR_CLIENT_KEY>
                 subscription_order_ref: 2rIbzBBpNjUH681AmQilntIzz3b
                 environment: sandbox
       parameters:
@@ -721,7 +721,7 @@ paths:
           description: The PortOne Key of the merchant
           schema:
             type: string
-          example: 'gvFFggsdgGfrshuh'
+          example: '<YOUR_CLIENT_KEY>'
         - name: Authorization
           in: header
           description: The `Authorization` header is used to include the JWT for authenticating API requests; learn how to generate the token <a href="/docs/jwt-authentication" target="_blank">in this guide</a>
@@ -729,7 +729,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjI2NDk3NjU5MDEsImlhdCI6MTY0OTc2NTkwMSwiaXNzIjoiQ0hBSVBBWSIsInN1YiI6Ik5QU2taWlllZkd5S3ZCeGkifQ.VHicuV4dvfp8skktlcRVJNS_WwsD_MtKB4JLBbLWOcQ
+            <YOUR_JWT_TOKEN>
       responses:
         '200':
           description: Successful response
@@ -799,7 +799,7 @@ paths:
           description: The PortOne Key of the merchant
           schema:
             type: string
-          example: 'gvFFggsdgGfrshuh'
+          example: '<YOUR_CLIENT_KEY>'
         - name: Authorization
           in: header
           description: The `Authorization` header is used to include the JWT for authenticating API requests; learn how to generate the token <a href="/docs/jwt-authentication" target="_blank">in this guide</a>
@@ -807,7 +807,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjI2NDk3NjU5MDEsImlhdCI6MTY0OTc2NTkwMSwiaXNzIjoiQ0hBSVBBWSIsInN1YiI6Ik5QU2taWlllZkd5S3ZCeGkifQ.VHicuV4dvfp8skktlcRVJNS_WwsD_MtKB4JLBbLWOcQ
+            <YOUR_JWT_TOKEN>
         - name: orderRef
           in: path
           schema:
@@ -846,7 +846,7 @@ paths:
                       }
                     ],
                     "allow_accumulate": "Y",
-                    "portone_key": "NPSkZZYefGyKvBxi",
+                    "portone_key": "<YOUR_CLIENT_KEY>",
                     "created_at": "2023-06-27T11:32:57.073143Z",
                     "currency": "THB",
                     "country_code": "",
@@ -934,7 +934,7 @@ paths:
           description: The PortOne Key of the merchant
           schema:
             type: string
-          example: 'gvFFggsdgGfrshuh'
+          example: '<YOUR_CLIENT_KEY>'
         - name: Authorization
           in: header
           description: The `Authorization` header is used to include the JWT for authenticating API requests; learn how to generate the token <a href="/docs/jwt-authentication" target="_blank">in this guide</a>
@@ -942,7 +942,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjI2NDk3NjU5MDEsImlhdCI6MTY0OTc2NTkwMSwiaXNzIjoiQ0hBSVBBWSIsInN1YiI6Ik5QU2taWlllZkd5S3ZCeGkifQ.VHicuV4dvfp8skktlcRVJNS_WwsD_MtKB4JLBbLWOcQ
+            <YOUR_JWT_TOKEN>
         - name: orderRef
           in: path
           schema:
@@ -1043,7 +1043,7 @@ paths:
           description: The PortOne Key of the merchant
           schema:
             type: string
-          example: 'gvFFggsdgGfrshuh'
+          example: '<YOUR_CLIENT_KEY>'
         - name: Authorization
           in: header
           description: The `Authorization` header is used to include the JWT for authenticating API requests; learn how to generate the token <a href="/docs/jwt-authentication" target="_blank">in this guide</a>
@@ -1051,7 +1051,7 @@ paths:
             type: string
           example: >-
             Bearer
-            eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjI2NDk3NjU5MDEsImlhdCI6MTY0OTc2NTkwMSwiaXNzIjoiQ0hBSVBBWSIsInN1YiI6Ik5QU2taWlllZkd5S3ZCeGkifQ.VHicuV4dvfp8skktlcRVJNS_WwsD_MtKB4JLBbLWOcQ
+            <YOUR_JWT_TOKEN>
         - name: orderRef
           in: path
           schema:

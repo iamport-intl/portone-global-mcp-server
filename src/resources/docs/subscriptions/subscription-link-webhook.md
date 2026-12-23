@@ -14,7 +14,7 @@ JSON
 {
   "allow_accumulate": "N",
   "recurring_amount": 103,
-  "chaipaykey": "qcFJvupbcbdcyNFg",
+  "chaipaykey": "<YOUR_CLIENT_KEY>",
   "currency": "VND",
   "customer_email_address": "nitesh@portone.io",
   "customer_name": "Nitesh",
@@ -42,7 +42,7 @@ JSON
   "collected_amount": 103,
   "ip_address": "103.23.238.249",
   "collected_count": 1,
-  "portone_key": "qcFJvupbcbdcyNFg",
+  "portone_key": "<YOUR_CLIENT_KEY>",
   "trial_frequency": 7,
   "trial_period": "D",
   "next_deduction_amount": 103,
